@@ -1,0 +1,14 @@
+{
+  "excel_file_path": "D:/XMH_PROJECT/PythonProject/YJNY/HotSpotTruss/testdata/计算测试表.xlsx",
+  "positions": "90,100",
+  "safety_factor": "1.25",
+  "excel_data": {
+    "cycle_number": 134000000,
+    "acceleration_x": 0.787466971,
+    "acceleration_y": 0.384066009,
+    "angular_acceleration_x": 0.071963329,
+    "angular_acceleration_y": 0.161938484,
+    "angular_acceleration_z": 0.243373118
+  },
+  "last_results": "================ 计算结果 ================\n\n【位置 90.0 的计算结果】\n等效疲劳载荷应力range: 25.165977\n\n焊缝单通道计算结果:\n  焊缝90.0单通道_Acceleration x: 63.916273\n  焊缝90.0单通道_Acceleration y: 131.050270\n  焊缝90.0单通道_Angular acceleration x: 699.411141\n  焊缝90.0单通道_Angular acceleration y: 310.809097\n  焊缝90.0单通道_Angular acceleration z: 206.809834\n\n热点计算结果:\n  焊缝90.0热点_Acceleration x: 51.133019\n  焊缝90.0热点_Acceleration y: 104.840216\n  焊缝90.0热点_Angular acceleration x: 559.528913\n  焊缝90.0热点_Angular acceleration y: 248.647278\n  焊缝90.0热点_Angular acceleration z: 165.447867\n\n==================================================\n\n【位置 100.0 的计算结果】\n等效疲劳载荷应力range: 27.962197\n\n焊缝单通道计算结果:\n  焊缝100.0单通道_Acceleration x: 71.018081\n  焊缝100.0单通道_Acceleration y: 145.611411\n  焊缝100.0单通道_Angular acceleration x: 777.123490\n  焊缝100.0单通道_Angular acceleration y: 345.343442\n  焊缝100.0单通道_Angular acceleration z: 229.788704\n\n热点计算结果:\n  焊缝100.0热点_Acceleration x: 56.814465\n  焊缝100.0热点_Acceleration y: 116.489129\n  焊缝100.0热点_Angular acceleration x: 621.698792\n  焊缝100.0热点_Angular acceleration y: 276.274753\n  焊缝100.0热点_Angular acceleration z: 183.830963\n"
+}

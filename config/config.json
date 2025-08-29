@@ -1,0 +1,36 @@
+{
+    "hotspot": {
+        "excel_file_path": "D:/XMH_PROJECT/PythonProject/YJNY/HotSpotTruss_new/testdata/计算测试表.xlsx",
+        "positions": "90, 100, 125",
+        "safety_factor": "1.25",
+        "excel_data": {}
+    },
+    "diff": {
+        "ansys_path": "D:\\software\\ANSYS Inc\\v221\\ansys\\bin\\winx64\\ansys2022R1.exe",
+        "apdl_path": "D:\\software\\ANSYS Inc\\v221\\ansys\\apdl\\",
+        "work_dir": "D:\\XMH_PROJECT\\PythonProject\\YJNY\\result\\",
+        "db_file": "",
+        "rst_file1": "",
+        "rst_file2": "",
+        "output_rst": "diffresult"
+    },
+    "display": {
+        "colormap": "jet",
+        "show_edges": true,
+        "background_color": "白色",
+        "zoom_scale": 0.15,
+        "screenshot_interval": 1.0
+    },
+    "app": {
+        "window_geometry": {
+            "x": 0,
+            "y": 23,
+            "width": 1920,
+            "height": 1009
+        },
+        "last_work_dir": "",
+        "max_memory_mb": 1024,
+        "max_workers": 4,
+        "auto_save_interval": 300
+    }
+}
